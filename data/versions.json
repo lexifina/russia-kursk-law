@@ -2490,12 +2490,21 @@
     },
     {
      "from": "2026-11-26",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-11-29",
+     "status": "replaced",
      "text_as_of": null,
      "units": 101,
      "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region46",
      "sha256": "b7d13832df90bb873889880d0a345e7c5a905199109ca79f486bfd1f66b10c11"
+    },
+    {
+     "from": "2026-11-30",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 105,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region46",
+     "sha256": "4081075a0f5bf3e6edac30ce251aeb40209f562916a98549a19b46355916f697"
     }
    ]
   }
