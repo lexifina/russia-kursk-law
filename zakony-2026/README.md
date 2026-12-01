@@ -1,6 +1,6 @@
 # Kursk Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 23 versions, from 2026-01-30 (latest in force: 2026-11-26) · <http://publication.pravo.gov.ru/documents/block/region46>
+Законы 2026 · 24 versions, from 2026-01-30 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region46>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -8,7 +8,11 @@
 | Закон № 10-ЗКО | [10-zko.md](10-zko.md) | 1 | 2026-03-03 |
 | Закон № 100-ЗКО | [100-zko.md](100-zko.md) | 1 | 2026-11-26 |
 | Закон № 101-ЗКО | [101-zko.md](101-zko.md) | 1 | 2026-11-26 |
+| Закон № 102-ЗКО | [102-zko.md](102-zko.md) | 1 | 2026-11-30 |
+| Закон № 106-ЗКО | [106-zko.md](106-zko.md) | 1 | 2026-11-30 |
 | Закон № 11-ЗКО | [11-zko.md](11-zko.md) | 1 | 2026-03-03 |
+| Закон № 110-ЗКО | [110-zko.md](110-zko.md) | 1 | 2026-11-30 |
+| Закон № 112-ЗКО | [112-zko.md](112-zko.md) | 1 | 2026-11-30 |
 | Закон № 12-ЗКО | [12-zko.md](12-zko.md) | 1 | 2026-03-03 |
 | Закон № 13-ЗКО | [13-zko.md](13-zko.md) | 1 | 2026-03-06 |
 | Закон № 14-ЗКО | [14-zko.md](14-zko.md) | 1 | 2026-03-06 |
