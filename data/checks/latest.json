@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:34:00Z",
+ "generated": "2026-12-06T06:21:49Z",
  "latest": {
   "pravo-kursk|russia/kursk/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1494,
     "source_in_scope": 1494
    },
-   "check_id": "ru-pravo-kursk-20261205T055045Z",
+   "check_id": "ru-pravo-kursk-20261206T054809Z",
    "commits": null,
    "corpus": "russia/kursk/acts",
    "error": null,
-   "finished": "2026-12-05T05:52:04Z",
+   "finished": "2026-12-06T05:48:49Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region46: 1494 law-type documents listed (every page read); 1494 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1494 law-type documents in block region46; newest published 2026-12-02",
    "source": "pravo-kursk",
-   "started": "2026-12-05T05:50:45Z",
+   "started": "2026-12-06T05:48:09Z",
    "unexplained": 0,
    "update": {
     "parts": []
