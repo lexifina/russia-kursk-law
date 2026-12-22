@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-21T15:09:20Z",
+ "generated": "2026-12-22T15:09:48Z",
  "latest": {
   "pravo-kursk|russia/kursk/acts": {
    "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-kursk-20261221T150509Z",
+   "check_id": "ru-pravo-kursk-20261222T150524Z",
    "commits": null,
    "corpus": "russia/kursk/acts",
    "error": "RuntimeError: russia-kursk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-21T15:05:11Z",
+   "finished": "2026-12-22T15:05:26Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-kursk",
-   "started": "2026-12-21T15:05:09Z",
+   "started": "2026-12-22T15:05:24Z",
    "unexplained": 0,
    "verify": null
   }
